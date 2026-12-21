@@ -1,0 +1,45 @@
+{
+  "name": "vite-agent-cred-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI and Vite plugin to detect CVE-2026-140097, unsafe --host/allowedHosts exposure, and _sw_rpc AI-agent credential theft backdoors.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "vite-agent-cred-guard": "./bin/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "vite",
+    "security",
+    "cve-2026-140097",
+    "sw_rpc",
+    "claude-code",
+    "codex",
+    "ai-agent-security",
+    "vite-plugin"
+  ],
+  "author": "Siva Sai <ysskrishna@users.noreply.github.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ysskrishna/vite-agent-cred-guard.git"
+  }
+}
