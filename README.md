@@ -8,7 +8,7 @@ Zero-dependency CLI and Vite plugin that audits projects for **CVE-2026-140097**
 
 ## Features
 
-- **CVE-2026-140097 lockfile ranges.** Flags Vite `4.0.0` to `6.4.5`, `7.0.0` to `7.3.7`, and `8.0.0` to `8.3.6` in `package-lock.json`, `pnpm-lock.yaml`, `yarn.lock`, and `package.json`.
+- **CVE-2026-140097 lockfile ranges.** Flags Vite `4.0.0` to `6.4.5` (fixed in `6.4.6`), `7.0.0` to `7.3.7` (fixed in `7.3.8`), `8.0.0` to `8.1.6` (fixed in `8.1.7`), `8.2.0` to `8.2.4` (fixed in `8.2.5`), and `8.3.0` to `8.3.6` (fixed in `8.3.7`) in `package-lock.json`, `pnpm-lock.yaml`, `yarn.lock`, and `package.json`. `8.1.7` and `8.2.5` are not flagged.
 - **Unsafe network exposure.** Flags `vite --host` / `0.0.0.0` scripts and `host: true` / `allowedHosts: true` in `vite.config.*`.
 - **`_sw_rpc` and credential-path indicators.** Flags `_sw_rpc` routes, `__vite-browser-external` / `__vite-optional-peer-dep` probes, and reads of `~/.claude`, `.claude.json`, `~/.codex`, `~/.aws/credentials`, and `~/.config/gh/hosts.yml`.
 - **Runtime middleware guard.** Returns `403` on `/_sw_rpc` requests and blocks remote requests to `__vite-browser-external` / `__vite-optional-peer-dep`.
@@ -18,14 +18,7 @@ Zero-dependency CLI and Vite plugin that audits projects for **CVE-2026-140097**
 Requires Node.js 18 or newer. There are no package dependencies.
 
 ```bash
-git clone https://github.com/ysskrishna/vite-agent-cred-guard.git
-cd vite-agent-cred-guard
-```
-
-To use the plugin from an application, install this clone by path:
-
-```bash
-npm install /path/to/vite-agent-cred-guard
+npm i -D vite-agent-cred-guard
 ```
 
 ## Usage
@@ -33,9 +26,9 @@ npm install /path/to/vite-agent-cred-guard
 Scan the current directory, or another project with `--cwd`. `--json` prints the scan result. `--strict` also fails the process when a medium finding is present. By default the process exits 1 only for high and critical findings.
 
 ```bash
-node bin/cli.js
-node bin/cli.js --json --strict
-node bin/cli.js --cwd /path/to/project
+npx vite-agent-cred-guard
+npx vite-agent-cred-guard --json --strict
+npx vite-agent-cred-guard --cwd /path/to/project
 ```
 
 Add the Vite plugin in the application config. `strict: true` throws instead of warning when the dev server is network-exposed. `allowNonLoopback: true` skips those host checks.
@@ -55,6 +48,7 @@ export default defineConfig({
 git clone https://github.com/ysskrishna/vite-agent-cred-guard.git
 cd vite-agent-cred-guard
 npm test
+node bin/cli.js --help
 ```
 
 `npm test` runs `node --test test/*.test.mjs`. CI runs the same command on Node.js 18, 20, and 22.
