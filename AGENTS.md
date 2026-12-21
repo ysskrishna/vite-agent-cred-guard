@@ -49,7 +49,7 @@ the same command on Node.js 18, 20, and 22.
 
 ## Releases
 
-The package version in `package.json` is `1.0.0`. Shipped notes live under
-`## [1.0.0]` in `CHANGELOG.md`. Unreleased work stays under `## [Unreleased]`.
-There is no release workflow in this repository. Do not tag or publish unless
-the maintainer asks. Security reports follow `SECURITY.md`.
+The package version lives in `package.json`. Put shipped notes under a dated
+version heading in `CHANGELOG.md`, and work in progress under `## [Unreleased]`.
+`.github/workflows/publish.yml` validates full version tags and publishes to npm.
+Do not tag or publish unless the maintainer asks. Security reports follow `SECURITY.md`.
