@@ -24,8 +24,10 @@ the dev server. Keep the scanner and the plugin free of runtime dependencies.
 - Source walk skips `node_modules`, `.git`, `dist`, `build`, `.next`, `.nuxt`,
   `coverage`, and `.svelte-kit`. It stops at 1500 files and skips files larger
   than 512 KiB. It reads JavaScript, TypeScript, and JSON only.
-- Version check: `src/semver.js`. Affected ranges are `4.0.0` to `6.4.5`,
-  `7.0.0` to `7.3.7`, and `8.0.0` to `8.3.6`.
+- Version check: `src/semver.js`. Affected ranges are `4.0.0` to `6.4.5`
+  (fixed in `6.4.6`), `7.0.0` to `7.3.7` (fixed in `7.3.8`), `8.0.0` to `8.1.6`
+  (fixed in `8.1.7`), `8.2.0` to `8.2.4` (fixed in `8.2.5`), and `8.3.0` to
+  `8.3.6` (fixed in `8.3.7`). `8.1.7` and `8.2.5` are not affected.
 - Plugin: `src/plugin.js` exports `viteAgentCredGuard`. Options are `strict`
   and `allowNonLoopback`. The plugin uses `enforce: "pre"`. It warns, or throws
   when `strict` is set, if `server.host` is `true`, `0.0.0.0`, or `::`, or if
