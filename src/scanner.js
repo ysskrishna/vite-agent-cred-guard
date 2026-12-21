@@ -17,7 +17,7 @@ const BACKDOOR_RULES = [
     severity: "high",
     regex: /(__vite-browser-external|__vite-optional-peer-dep)/,
     title: "Reference to CVE-2026-140097 virtual module vector",
-    remediation: "Verify this reference is legitimate Vite internals and not an exploit payload or malicious plugin.",
+    remediation: "Check that this reference is legitimate Vite internals and not an exploit payload or malicious plugin.",
   },
   {
     id: "AGENT_CRED_PATH_ACCESS",
