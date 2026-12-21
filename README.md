@@ -3,6 +3,8 @@
 [![CI](https://github.com/ysskrishna/vite-agent-cred-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/ysskrishna/vite-agent-cred-guard/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/vite-agent-cred-guard.svg?style=flat-square)](https://www.npmjs.com/package/vite-agent-cred-guard)
 [![npm downloads](https://img.shields.io/npm/dm/vite-agent-cred-guard.svg?style=flat-square)](https://www.npmjs.com/package/vite-agent-cred-guard)
+[![Context7](https://img.shields.io/badge/Context7-docs-18181B)](https://context7.com/ysskrishna/vite-agent-cred-guard)
+[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-ask-18181B)](https://deepwiki.com/ysskrishna/vite-agent-cred-guard)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/ysskrishna/vite-agent-cred-guard/blob/main/LICENSE)
 [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
