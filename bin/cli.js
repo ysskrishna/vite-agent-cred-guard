@@ -14,7 +14,7 @@ if (args.includes("--help") || args.includes("-h")) {
 Scan Vite projects for CVE-2026-140097, unsafe --host/allowedHosts configs, and _sw_rpc agent-credential backdoors.
 
 Usage:
-  node bin/cli.js [options]
+  npx vite-agent-cred-guard [options]
 
 Options:
   --cwd <path>   Directory to scan (default: current working directory)

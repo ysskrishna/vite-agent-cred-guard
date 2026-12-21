@@ -13,7 +13,15 @@ test("CVE-2026-140097 vulnerable version range boundaries", () => {
   assert.equal(isVulnerableViteVersion("6.4.6").vulnerable, false);
   assert.equal(isVulnerableViteVersion("7.3.7").vulnerable, true);
   assert.equal(isVulnerableViteVersion("7.3.8").vulnerable, false);
+  assert.equal(isVulnerableViteVersion("8.0.0").vulnerable, true);
+  assert.equal(isVulnerableViteVersion("8.0.0").fixedIn, "8.1.7");
+  assert.equal(isVulnerableViteVersion("8.1.6").vulnerable, true);
+  assert.equal(isVulnerableViteVersion("8.1.7").vulnerable, false);
+  assert.equal(isVulnerableViteVersion("8.2.4").vulnerable, true);
+  assert.equal(isVulnerableViteVersion("8.2.4").fixedIn, "8.2.5");
+  assert.equal(isVulnerableViteVersion("8.2.5").vulnerable, false);
   assert.equal(isVulnerableViteVersion("8.3.6").vulnerable, true);
+  assert.equal(isVulnerableViteVersion("8.3.6").fixedIn, "8.3.7");
   assert.equal(isVulnerableViteVersion("8.3.7").vulnerable, false);
   assert.equal(isVulnerableViteVersion("3.2.7").vulnerable, false);
 });

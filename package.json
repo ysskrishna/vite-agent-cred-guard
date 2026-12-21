@@ -41,5 +41,9 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/ysskrishna/vite-agent-cred-guard.git"
+  },
+  "homepage": "https://github.com/ysskrishna/vite-agent-cred-guard#readme",
+  "bugs": {
+    "url": "https://github.com/ysskrishna/vite-agent-cred-guard/issues"
   }
 }
