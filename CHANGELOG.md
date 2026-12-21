@@ -1,0 +1,16 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-21
+
+### Added
+
+- CLI scan for CVE-2026-140097 Vite ranges, unsafe `--host` and `allowedHosts` settings, and `_sw_rpc` credential-path indicators.
+- Vite plugin that warns or fails on a network-exposed dev server and returns 403 for `_sw_rpc` and remote virtual-module probes.
+- Node.js test suite and CI on Node.js 18, 20, and 22.
